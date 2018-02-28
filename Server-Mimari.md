@@ -6,10 +6,10 @@
 * Player Name
 
 # Game Server Instances (Multiple per game)
--Send Specific player critical info
--->Bullet info
--->Player position
--->player look
+* Send Specific player critical info
+** Bullet info
+** Player position
+** player look
 
 -Send Location info
 -->Loots
