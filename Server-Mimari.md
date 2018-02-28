@@ -16,7 +16,7 @@
 * Broken Boxes
 
 # Game Events (Global Events)
-### Player Dead(Somebody Killed)
-### Game Finished
-### Halka daralıyor zaman
+* Player Dead(Somebody Killed)
+* Game Finished
+* Halka daralıyor zaman
 
