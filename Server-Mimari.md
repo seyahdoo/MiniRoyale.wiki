@@ -1,9 +1,9 @@
 # Master Server
-## -Matchmaking
+* Matchmaking
 
 # Static Info server
-## -Player Avatar
-## -Player Name
+* Player Avatar
+* Player Name
 
 # Game Server Instances (Multiple per game)
 -Send Specific player critical info
