@@ -6,7 +6,7 @@
 * Player Name
 
 # Game Server Instances (Multiple per game)
-## Send Specific player critical info
+### Send Specific player critical info
 *  Bullet info
 *  Player position
 *  player look
